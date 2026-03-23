@@ -1,0 +1,76 @@
+email_body,accion_requerida,prioridad,sistema_afectado,tema_email,tipo_ticket,prioridad_nivel
+Dificultad con la batería del MacBook Air M1.,,,MacBook Air M1,Dificultad,,
+El Servicio de Gestión de AWS requiere atención inmediata para la optimización de costos y el monitoreo de despliegues debido a cargos inesperadamente altos.,optimización de costos,atención inmediata,El Servicio de Gestión de AWS,cargos inesperadamente altos,,high
+El cliente busca orientación sobre administración de servidores y soluciones de TI.,orientación,,servidores,administración,busca,
+El cliente enfrenta problemas de Wi-Fi con la HP DeskJet 3755. No puede imprimir de forma inalámbrica. Necesita asistencia para la solución de problemas.,asistencia para la solución de problemas,,HP DeskJet 3755,,problemas,
+"El cliente informa que la pantalla parpadea en el Dell XPS 13 9310. Por favor, proporcione asistencia de diagnóstico para resolver el problema rápidamente.",asistencia de diagnóstico,rápidamente,Dell XPS 13 9310,pantalla parpadea en el Dell XPS 13 9310,pantalla parpadea,medium
+El cliente informa que no hay sonido en el Samsung QLED QN90A después de una actualización de firmware. Necesita una resolución urgente.,resolución,urgente,Samsung QLED QN90A,no hay sonido,actualización de firmware,high
+El cliente necesita ayuda con el desarrollo de software para el sistema de tickets de su organización.,desarrollo de software,,sistema de tickets,,necesita,
+El departamento de Recursos Humanos no puede acceder a las comunicaciones vitales en Slack 4.23.0.,no puede acceder,,Recursos Humanos,comunicaciones vitales en Slack 4.23.0,,
+"El router Cisco ISR4331 se desconecta a menudo, interrumpiendo las comunicaciones críticas durante las conferencias empresariales.",se desconecta,a menudo,router Cisco ISR4331,interrumpiendo las comunicaciones críticas durante las conferencias empresariales,,high
+"El teclado de mi tableta Microsoft Surface Pro 7 no responde y no se ilumina. Por favor, aconsejen o reemplacen.","por favor, aconsejen o reemplacen",,Microsoft Surface Pro 7,,teclado,
+Es necesaria una investigación inmediata sobre la interrupción en el servicio de gestión de AWS que está impactando funciones comerciales esenciales.,investigación inmediata,inmediata,servicio de gestión de AWS,interrupción en el servicio de gestión de AWS,interrupción,high
+Estamos enfrentando desafíos relacionados con el rendimiento de nuestro enrutador Cisco ISR4331 y necesitamos asistencia técnica rápida para abordar estos problemas.,asistencia técnica rápida,rapida,enrutador Cisco ISR4331,desafíos relacionados con el rendimiento,abordar estos problemas,high
+"Estimado <nombre>, un usuario ha informado sobre inconvenientes con la instalación de Windows 11 Pro. Te ruego que proporciones ayuda para solucionar este problema con rapidez. Saludos, <nombre>.",,rapidez,Windows 11 Pro,informado sobre inconvenientes con la instalación de Windows 11 Pro,inconvenientes,high
+"Estimado Soporte al Cliente, Mi MacBook Air M1 se ha estado apagando inesperadamente durante su uso, posiblemente debido a un problema de batería. Por favor, asista lo antes posible. Saludos, <name>.",apagando,apagando inesperadamente,MacBook Air M1,batería,problema de batería,high
+"Estimado Soporte al Cliente, estoy experimentando problemas de parpadeo de pantalla con mi MacBook Air M1 de 13 pulgadas. Necesito asistencia para resolver este problema de manera rápida. Gracias, <name>.",asistencia,rápido,MacBook Air M1 de 13 pulgadas,parpadeo de pantalla,problemas de parpadeo de pantalla con mi MacBook Air M1 de 13 pulgadas,high
+"Estimado Soporte,
+
+Estoy solicitando un intercambio inmediato por el dañado Samsung QLED QN90A comprado bajo el número de cuenta <acc_num>. Por favor, prioricen este asunto con urgencia.
+
+Saludos,
+<name>",intercambio,inmediato,dañado Samsung QLED QN90A,Samsung QLED QN90A comprado bajo el número de cuenta <acc_num>,,high
+"Estimado equipo de atención al cliente,
+
+He encontrado un inconveniente al realizar la instalación de Norton Antivirus Plus. ¿Podrían asistirme para solucionarlo?
+
+Saludos cordiales,
+<name>
+<tel_num>
+<email>",asistirme,,Norton Antivirus Plus,inconveniente al realizar la instalación de Norton Antivirus Plus,asistencia,
+"Estimado equipo de atención al cliente, estoy teniendo un inconveniente con la batería de mi Lenovo IdeaPad 5. Agradezco su ayuda. Atentamente, <nombre>",ayuda,,batería de mi Lenovo IdeaPad 5,,inconveniente,
+"Estimado equipo de atención, estoy enfrentando problemas para instalar Kaspersky Internet Security 2024. ¿Serían tan amables de ofrecerme ayuda para solucionar esta situación? Gracias, <name>",ayuda,amables de ofrecerme,Kaspersky Internet Security 2024,problemas para instalar Kaspersky Internet Security 2024,,low
+"Estimado soporte al cliente, estoy enfrentando problemas de depuración en aplicaciones utilizando Visual Studio Code 1.70 en dispositivos gestionados por RRHH. Se requiere ayuda inmediata. Saludos, <name>",ayuda inmediata,inmediata,dispositivos gestionados por RRHH,,problemas de depuración,high
+"Estimado soporte, solicito una devolución para mi HP DeskJet 3755. Tiene una funcionalidad inadecuada y conectividad inalámbrica inconsistente.",devolución,,HP DeskJet 3755,funcionalidad inadecuada,solicito una devolución,
+"Estimado/a <name>, estoy experimentando dificultades para poder actualizar a Windows 11 Pro en mi cuenta (<acc_num>). Te agradecería tu ayuda. Puedes comunicarte conmigo al <tel_num>. Gracias, <name>",te agradecería tu ayuda,,Windows 11 Pro,dificultades para poder actualizar a Windows 11 Pro en mi cuenta,<acc_num>,
+Estoy enfrentando inconvenientes con el envío de mi pedido de la Samsung Galaxy Tab S7.,inconvenientes,inconvenientes,mi pedido de la Samsung Galaxy Tab S7,,envío,medium
+Estoy experimentando problemas de parpadeo de pantalla en mi Dell XPS 13 9310.,,,Dell XPS 13 9310,parpadeo de pantalla,experimentando problemas,
+Estoy experimentando problemas de parpadeo en la pantalla de mi Dell XPS 13 9310.,,,Dell XPS 13 9310,,parpadeo,
+Estoy teniendo inconvenientes con el envío de mi solicitud del Samsung Galaxy Tab S7.,,,Samsung Galaxy Tab S7,,inconvenientes,
+Fallo de comunicación crítico para la misión debido a la caída del enrutador Cisco ISR4331. Necesita diagnóstico urgente para la restauración de la red. ¡Se requiere atención inmediata!,diagnóstico urgente,critico,caída del enrutador Cisco ISR4331,misión,comunicación,high
+Hay configuraciones de red en conflicto.,,,configuraciones de red,,en conflicto,
+He recibido un Dell XPS 13 9310 en mal estado y necesito asistencia lo antes posible.,asistencia,lo antes posible,Dell XPS 13 9310,en mal estado,,high
+He recibido un Samsung Galaxy Tab S7 que está dañado. Requiero asistencia.,asistencia,,Samsung Galaxy Tab S7,He recibido un Samsung Galaxy Tab S7 que está dañado.,,
+"Hola <name>, hace poco adquirí un Lenovo IdeaPad 5 en su establecimiento y el teclado presenta fallas. Le agradecería su ayuda. Atentamente, <name>.",Le agradecería,Le,Lenovo IdeaPad 5,teclado presenta fallas,adquirí en su establecimiento,medium
+"Hola Soporte al Cliente, adquirí recientemente un Lenovo IdeaPad 5 debido a una promoción en línea, pero parece que es engañosa. ¿Podrían ayudarme a solventar este inconveniente? Saludos, <nombre>",adquirí,recientemente,Lenovo IdeaPad 5,debido a una promoción en línea,engañosa,low
+"Hola servicio al cliente, quisiera indagar acerca de la disponibilidad y las especificaciones del MacBook Air M1. Agradezco de antemano. Saludos, <nombre>",indagar,,disponibilidad y las especificaciones del MacBook Air M1,indagar acerca de la disponibilidad y las especificaciones,MacBook Air M1,
+"Hola,
+
+¿Podrías por favor verificar la disponibilidad y los precios para el MacBook Air M1, tanto en línea como en la tienda? Espero tu respuesta. ¡Gracias!
+
+Saludos cordiales,
+<name>",verificar,verificación,MacBook Air M1,disponibilidad y los precios,,low
+"Hola, estoy experimentando problemas intermitentes de conexión Wi-Fi con mi Dell XPS 13 9310. ¿Podría proporcionar orientación o soluciones a la brevedad posible? Gracias. Saludos, <name>.",orientación o soluciones,brevedad posible,conexión Wi-Fi con mi Dell XPS 13 9310,,problemas intermitentes de conexión Wi-Fi,medium
+"Hola, estoy interesado en aprender más sobre los costos de su servicio de consultoría de TI y cualquier desafío potencial en la integración del software de nuestra empresa. Gracias, <name>",aprender más,más,servicio de consultoría de TI,costos de su servicio de consultoría de TI,,low
+"Hola, me gustaría saber la disponibilidad de las laptops Dell XPS 13 9310 y preguntar si hay opciones de descuento por compras al por mayor. Por favor, hágamelo saber. Saludos, <name>",opciones de descuento por compras al por mayor,,laptops Dell XPS 13 9310,disponibilidad de las laptops Dell XPS 13 9310,,
+"Hola, necesito devolver mi Epson EcoTank ET-4760. Tiene atascos de papel frecuentes y muestra códigos de error. Por favor, ayúdame con el proceso de devolución.",devolver,frecuentes,Epson EcoTank ET-4760,atascos de papel frecuentes,devolución,medium
+"Hola, noté un error de facturación con respecto a mi reciente compra de la impresora HP DeskJet 3755. Mi número de cuenta es <acc_num>. ¿Podría ayudarme a resolver este problema?",<acc_num>,,HP DeskJet 3755,,error de facturación,
+"Hola, recientemente compré un MacBook Air M1, pero hay un error en la factura. ¿Alguien podría ayudar a corregirlo? Mi ID de pedido es <order_id>. Gracias, <name>, <email>, <tel_num>.",corregir,,MacBook Air M1,<order_id>,error,
+"Hola, recientemente recibí mi pedido, un Dell XPS 13 9310, y el color no coincide con las especificaciones. ¿Podrías ayudarme con el proceso de devolución? Gracias. Saludos, <name> <tel_num>",devolución,recibí mi pedido,Dell XPS 13 9310,el color no coincide con las especificaciones,,medium
+"Hola, soporte al cliente, necesito ayuda para configurar y solucionar problemas para nuestras reuniones ejecutivas a través de Zoom versión 5.11.0. Este asunto es urgente. Gracias, <name>.",ayuda para configurar y solucionar problemas,urgente,Zoom versión 5.11.0,reuniones ejecutivas,soporte al cliente,high
+La aplicación se vuelve no receptiva mientras se exporta.,,no receptiva,,,se exporta,low
+La interrupción del servicio de AWS está causando tiempo de inactividad en la aplicación y requiere acción inmediata.,tiempo de inactividad en la aplicación,inmediata,servicio de AWS,,interrupción,high
+Los paneles de Jira no se están cargando en la versión 8.20.,no se están cargando,no,paneles de Jira,versión 8.20,Jira,low
+Mi Dell XPS 13 9310 se calienta excesivamente mientras estoy en videollamadas. Agradecería su pronta ayuda.,calienta excesivamente,excesivamente,Mi Dell XPS 13 9310,videollamadas,se calienta excesivamente mientras estoy en videollamadas,high
+Mi MacBook Air M1 no se enciende. Usé el cargador y adaptador correctos. ¿Podrías aconsejarme sobre las opciones de garantía o servicio?,garantía o servicio,,MacBook Air M1,Mi MacBook Air M1 no se enciende,,
+Necesita resolución en Jira.,resolución,,Jira,resolución en Jira,,
+Necesito ayuda con el desarrollo de software y la gestión del servidor.,ayuda,,gestión del servidor,ayuda con el desarrollo de software y la gestión del servidor,desarrollo de software,
+Necesito ayuda para configurar la impresión a través de mi impresora Canon.,configurar,,a través de mi impresora Canon,impresión,,
+Necesito una actualización de memoria para un mejor rendimiento,actualización de memoria,mejor rendimiento,memoria,,actualización,low
+No se puede acceder al correo electrónico y Excel durante la última semana.,se puede acceder,la última semana,correo electrónico y Excel,,no se puede acceder al correo electrónico y Excel,high
+"Nuestro router Cisco ISR4331 se reinicia cada hora, afectando operaciones críticas. Por favor, asista de inmediato.",operaciones críticas,asistencia de inmediato,Cisco ISR4331,reinicia cada hora,reinicia,high
+"Por favor, ayúdame a configurar la impresión inalámbrica en mi impresora.",impresión inalámbrica,inalámbrica,mi impresora,impresión inalámbrica en mi impresora,configurar,low
+"Por favor, integre la aplicación de ventas con la base de datos de pre-ventas; etiquételo como de baja prioridad.",integre la aplicación de ventas con la base de datos de pre-ventas,baja prioridad,aplicación de ventas,con la base de datos de pre-ventas,,low
+PyCharm 2024.2 se bloquea al ejecutar herramientas de análisis de código. Necesito ayuda urgente.,,ayuda urgente,PyCharm 2024.2,,se bloquea al ejecutar herramientas de análisis de código,high
+Se necesita ayuda urgente para los problemas de video de Zoom 5.11.0.,ayuda,ayuda urgente,Zoom 5.11.0,problemas de video de Zoom 5.11.0,,high
+Solicitando asistencia urgente para optimizar el rendimiento lento de la base de datos MySQL 8.0.30,asistencia,urgente,base de datos MySQL 8.0.30,optimizar el rendimiento lento de la base de datos MySQL 8.0.30,,high
